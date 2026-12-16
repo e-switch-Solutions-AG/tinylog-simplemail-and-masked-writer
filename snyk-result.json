@@ -106,10 +106,10 @@
     },
     "pkgs": [
       {
-        "id": "ch.eswitch.tinylog.writers:tinylog-simplemail-and-masked-writer@1.2.4",
+        "id": "ch.eswitch.tinylog.writers:tinylog-simplemail-and-masked-writer@1.2.5",
         "info": {
           "name": "ch.eswitch.tinylog.writers:tinylog-simplemail-and-masked-writer",
-          "version": "1.2.4"
+          "version": "1.2.5"
         }
       },
       {
@@ -127,17 +127,17 @@
         }
       },
       {
-        "id": "org.simplejavamail:simple-java-mail@9.3.10",
+        "id": "org.simplejavamail:simple-java-mail@9.3.11",
         "info": {
           "name": "org.simplejavamail:simple-java-mail",
-          "version": "9.3.10"
+          "version": "9.3.11"
         }
       },
       {
-        "id": "org.simplejavamail:core-module@9.3.10",
+        "id": "org.simplejavamail:core-module@9.3.11",
         "info": {
           "name": "org.simplejavamail:core-module",
-          "version": "9.3.10"
+          "version": "9.3.11"
         }
       },
       {
@@ -202,7 +202,7 @@
       "nodes": [
         {
           "nodeId": "root-node",
-          "pkgId": "ch.eswitch.tinylog.writers:tinylog-simplemail-and-masked-writer@1.2.4",
+          "pkgId": "ch.eswitch.tinylog.writers:tinylog-simplemail-and-masked-writer@1.2.5",
           "deps": [
             {
               "nodeId": "org.tinylog:tinylog-api:jar:2.8.1:compile"
@@ -211,7 +211,7 @@
               "nodeId": "org.tinylog:tinylog-impl:jar:2.8.1:compile"
             },
             {
-              "nodeId": "org.simplejavamail:simple-java-mail:jar:9.3.10:compile"
+              "nodeId": "org.simplejavamail:simple-java-mail:jar:9.3.11:compile"
             }
           ]
         },
@@ -226,11 +226,11 @@
           "deps": []
         },
         {
-          "nodeId": "org.simplejavamail:simple-java-mail:jar:9.3.10:compile",
-          "pkgId": "org.simplejavamail:simple-java-mail@9.3.10",
+          "nodeId": "org.simplejavamail:simple-java-mail:jar:9.3.11:compile",
+          "pkgId": "org.simplejavamail:simple-java-mail@9.3.11",
           "deps": [
             {
-              "nodeId": "org.simplejavamail:core-module:jar:9.3.10:compile"
+              "nodeId": "org.simplejavamail:core-module:jar:9.3.11:compile"
             },
             {
               "nodeId": "org.eclipse.angus:angus-mail:jar:2.0.5:compile"
@@ -247,8 +247,8 @@
           ]
         },
         {
-          "nodeId": "org.simplejavamail:core-module:jar:9.3.10:compile",
-          "pkgId": "org.simplejavamail:core-module@9.3.10",
+          "nodeId": "org.simplejavamail:core-module:jar:9.3.11:compile",
+          "pkgId": "org.simplejavamail:core-module@9.3.11",
           "deps": [
             {
               "nodeId": "jakarta.mail:jakarta.mail-api:jar:2.1.5:compile"
